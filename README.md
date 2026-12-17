@@ -4,7 +4,7 @@
 
 **CEO of [Project Veltrax](https://project-veltrax.netlify.app/) · Software engineer · Security analyst**
 
-[Portfolio](https://mbs-23.github.io/) · [LinkedIn](https://www.linkedin.com/in/bala-veera-venkata-sunil-podugu-294758292/) · [Email](mailto:bvvsedu@gmail.com) · [TryHackMe](https://tryhackme.com/p/balasunil)
+[Portfolio](https://bala-sunil-podugu.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bala-veera-venkata-sunil-podugu-294758292/) · [Email](mailto:bvvsedu@gmail.com) · [TryHackMe](https://tryhackme.com/p/balasunil)
 
 </div>
 
