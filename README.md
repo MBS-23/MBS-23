@@ -8,7 +8,9 @@
 
 </div>
 
-I build APIs, monitoring dashboards and applied AI tools. I’m based in Tanuku, India, and open to entry-level roles, freelance projects and collaborations.
+I completed my **Cybersecurity Analyst internship at Skills Uprise Spectranox from February to August 2026**. I built dashboards and email alerts for two training applications and worked with developers to resolve reported issues.
+
+I’m based in Tanuku, India. I’m currently working on independent software projects and mentoring students at Project Veltrax. I’m **open to entry-level roles in software development, security operations and technical support**, as well as freelance work.
 
 ### Project Veltrax
 
